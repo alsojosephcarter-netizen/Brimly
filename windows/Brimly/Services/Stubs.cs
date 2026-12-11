@@ -6,7 +6,6 @@ using Windows.Foundation;
 namespace Brimly.Services;
 
 public sealed class Camera { public static Camera Shared { get; } = new(); public bool Running, Recording; public void Stop() { } }
-public static class Monitors { public static void Start(NotchModel m) { } }
 public sealed class Rewind { public static Rewind Shared { get; } = new(); public void Start(NotchModel m) { } public void Add(string kind, string title, string detail, string reference) { } public void Clear() { } }
 public sealed class Breaks { public static Breaks Shared { get; } = new(); public void Start(NotchModel m) { } }
 public sealed class Notes { public static Notes Shared { get; } = new(); public void Flush() { } }

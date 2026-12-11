@@ -10,6 +10,7 @@ public static class Pages
         NotchPage page = p switch
         {
             Page.Home => new HomePage(),
+            Page.Media => new MediaPage(),
             _ => new MissingPage(Title(p)),
         };
         page.Attach(m);

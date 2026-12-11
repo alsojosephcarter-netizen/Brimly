@@ -1,5 +1,4 @@
 using System.Diagnostics;
-using System.Media;
 using Microsoft.UI.Xaml;
 using Microsoft.Win32;
 using Brimly.Notch;
@@ -75,6 +74,8 @@ public static class Startup
 /// The timer's alarm: rings again and again until stopped (or after 10 minutes).
 public static class TimerAlarm
 {
+    [System.Runtime.InteropServices.DllImport("winmm.dll", CharSet = System.Runtime.InteropServices.CharSet.Unicode)] static extern bool PlaySound(string file, IntPtr mod, uint flags);
+    [System.Runtime.InteropServices.DllImport("user32.dll")] static extern bool MessageBeep(uint type);
     static Microsoft.UI.Dispatching.DispatcherQueueTimer? timer;
     static DateTime started;
     public static bool Ringing => timer != null;
@@ -91,9 +92,9 @@ public static class TimerAlarm
         try
         {
             var f = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Windows), "Media", "Alarm01.wav");
-            if (File.Exists(f)) new SoundPlayer(f).Play(); else SystemSounds.Exclamation.Play();
+            if (!File.Exists(f) || !PlaySound(f, IntPtr.Zero, 0x20001 /* SND_ASYNC | SND_FILENAME */)) MessageBeep(0x30);
         }
-        catch { SystemSounds.Exclamation.Play(); }
+        catch { MessageBeep(0x30); }
     }
 }
 
