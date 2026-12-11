@@ -217,6 +217,7 @@ public sealed partial class NotchModel
             if (CameraShown) out_.Add(new(LiveItemKind.Camera));
             if (FocusShown) out_.Add(new(LiveItemKind.Focus));
             if (CapsShown) out_.Add(new(LiveItemKind.Caps));
+            if (Services.Browser.Shared.PlayingShelved != null) out_.Add(new(LiveItemKind.BrowseAudio));
             if (Services.Nearby.Shared.Peers.Count > 0 && Page != Page.Nearby && Prefs.S.IsOn(ActivityKind.Nearby) && Prefs.S.IsOn(Feature.Nearby))
                 out_.Add(new(LiveItemKind.Nearby));
             return out_.Take(5).ToList();

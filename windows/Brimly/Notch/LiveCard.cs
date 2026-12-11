@@ -67,6 +67,7 @@ public sealed class LiveCard : IDisposable
         LiveItemKind.Mic => $"{m.MicMuted}",
         LiveItemKind.Activity => m.Activity is LiveActivity a ? $"{a.Key}|{a.Title}|{a.Detail}|{a.Body}|{a.Progress:0.00}" : "",
         LiveItemKind.Claude => Services.ClaudeHub.Shared.CardSignature(Item.Id),
+        LiveItemKind.BrowseAudio => Services.Browser.Shared.PlayingShelved?.Title ?? "",
         LiveItemKind.Nearby => string.Join(",", Services.Nearby.Shared.Peers.Select(p => p.Name)),
         _ => "",
     };
@@ -144,6 +145,14 @@ public sealed class LiveCard : IDisposable
                 yield return F(Ui.Icon(G.Moon, 13, C.Indigo));
                 yield return S(Ui.Text(m.FocusName ?? "Focus", 12));
                 yield return F(Ui.Text("On", 12, null, C.W(0.55)));
+                break;
+            case LiveItemKind.BrowseAudio:
+                if (Services.Browser.Shared.PlayingShelved is not { } tab) yield break;
+                yield return F(Ui.Icon(G.Globe, 16, C.Cyan));
+                yield return S(TwoLines(tab.Title, "Playing in NotchBrowse"));
+                yield return F(Waveform.Make(C.Cyan));
+                yield return F(Ui.SmallIcon(G.Pause, tab.Pause));
+                yield return F(Ui.SmallIcon(G.Expand, () => { m.BeginClose(); tab.Owner.BringBack(); }));
                 break;
             case LiveItemKind.Caps:
                 yield return F(Ui.Text("⇪", 14));

@@ -67,6 +67,9 @@ public sealed class Browser
         return w;
     }
 
+    /// A tab in a tucked-away window that's playing sound (shown as a card under the open notch).
+    public WebTab? PlayingShelved => Windows.Where(w => w.Shelved).SelectMany(w => w.Tabs).FirstOrDefault(t => t.PlayingAudio);
+
     public void Removed(BrowserWindow w) { Windows.Remove(w); NotchModel.Shared.Notify(); }
 
     public void Remember(string title, string url)
@@ -142,6 +145,12 @@ public sealed class WebTab
     }
 
     public bool PlayingAudio => Web.CoreWebView2?.IsDocumentPlayingAudio ?? false;
+    public BrowserWindow Owner => owner;
+
+    public async void Pause()
+    {
+        try { if (Web.CoreWebView2 != null) await Web.CoreWebView2.ExecuteScriptAsync("document.querySelectorAll('video,audio').forEach(m => m.pause())"); } catch { }
+    }
 
     public async Task TakeSnapshot()
     {
