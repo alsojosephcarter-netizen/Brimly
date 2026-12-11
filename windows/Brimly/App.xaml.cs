@@ -14,6 +14,8 @@ public static class Program
             SingleInstance.PokeFirst();
             return 0;
         }
+        // NotchBrowse / WispAI keep their website data with Brimly's other data, not next to the .exe.
+        Environment.SetEnvironmentVariable("WEBVIEW2_USER_DATA_FOLDER", Path.Combine(Log.Dir, "WebView2"));
         WinRT.ComWrappersSupport.InitializeComWrappers();
         Application.Start(p =>
         {

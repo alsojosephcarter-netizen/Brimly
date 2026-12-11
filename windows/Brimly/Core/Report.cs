@@ -25,6 +25,7 @@ public static class Report
         sb.AppendLine($"Brimly version: {Version} ({RuntimeInformation.ProcessArchitecture})");
         sb.AppendLine($"Windows: {WindowsVersion()}");
         sb.AppendLine($".NET: {RuntimeInformation.FrameworkDescription}");
+        sb.AppendLine($"WebView2: {Services.Browser.WebView2Version() ?? "not installed"}");
         try
         {
             var mem = new Native.MEMORYSTATUSEX { dwLength = (uint)Marshal.SizeOf<Native.MEMORYSTATUSEX>() };

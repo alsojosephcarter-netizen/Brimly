@@ -22,6 +22,8 @@ public static class Pages
             Page.Volume => new VolumePage(),
             Page.Speed => new SpeedPage(),
             Page.Search => new SearchPage(),
+            Page.Mirror => new MirrorPage(),
+            Page.Browse => new BrowsePage(),
             _ => new MissingPage(Title(p)),
         };
         page.Attach(m);
