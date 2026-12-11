@@ -1,0 +1,54 @@
+# Builds the Windows version of Brimly (windows/) on every push, and uploads a zip you can download
+# from the run's page (Actions → this run → Artifacts). The Mac app isn't touched by this.
+name: Windows build
+
+on:
+  push:
+    paths: [ "windows/**", ".github/workflows/windows.yml" ]
+  pull_request:
+    paths: [ "windows/**", ".github/workflows/windows.yml" ]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [ x64, arm64 ]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Build Brimly
+        shell: pwsh
+        run: |
+          dotnet publish windows/Brimly/Brimly.csproj -c Release -r win-${{ matrix.arch }} -p:Platform=${{ matrix.arch }} -o out/Brimly
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+
+      - name: Build notch-hook (helper for coding agents)
+        shell: pwsh
+        run: |
+          dotnet publish windows/NotchHook/NotchHook.csproj -c Release -r win-${{ matrix.arch }} -o out/hook
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          Copy-Item out/hook/notch-hook.exe out/Brimly/
+
+      - name: Add read-me files
+        shell: pwsh
+        run: |
+          Copy-Item windows/README.md out/Brimly/ -ErrorAction SilentlyContinue
+          Copy-Item windows/TESTING.md out/Brimly/ -ErrorAction SilentlyContinue
+          Get-ChildItem out/Brimly | Select-Object -First 40 Name, Length
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Brimly-Windows-${{ matrix.arch }}
+          path: out/Brimly
+          if-no-files-found: error
+          retention-days: 30
