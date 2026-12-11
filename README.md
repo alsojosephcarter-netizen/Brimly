@@ -1,4 +1,13 @@
-# Brimly
+<p align="center">
+  <img src="docs/readme/icon.png" width="112" height="112" alt="Brimly icon">
+</p>
+
+<h1 align="center">Brimly</h1>
+
+<p align="center">
+  <b>Your notch, but alive.</b><br>
+  Live activities, quick tools and a little bit of joy, tucked into the top of your screen.
+</p>
 
 <p align="center">
   <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-macOS.zip"><img src="https://img.shields.io/badge/Download_for-macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS" height="44"></a>
@@ -6,45 +15,166 @@
   <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-x64.zip"><img src="https://img.shields.io/badge/Download_for-Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Download for Windows" height="44"></a>
 </p>
 
-<p align="center"><sub>macOS: Apple silicon · Windows: preview, not tested on a real PC yet (<a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip">ARM version</a>) · <a href="#installing">How to open it</a></sub></p>
+<p align="center">
+  <img src="https://img.shields.io/github/v/release/alsojosephcarter-netizen/Brimly?style=flat-square&label=version&color=ff5fa2" alt="Latest version">
+  <img src="https://img.shields.io/badge/macOS-14.2%2B%20·%20Apple%20silicon-111?style=flat-square" alt="macOS 14.2+ on Apple silicon">
+  <img src="https://img.shields.io/badge/Windows-preview-0078D4?style=flat-square" alt="Windows preview">
+  <img src="https://img.shields.io/badge/tracking-none-30d158?style=flat-square" alt="No tracking">
+  <img src="https://img.shields.io/github/license/alsojosephcarter-netizen/Brimly?style=flat-square&color=8b5cf6" alt="GPL-3.0 licence">
+</p>
 
-Brimly turns the notch on your MacBook into a home for live activities, controls and quick tools. Hover the notch and it opens with a bouncy animation. Move away and it tucks itself back in.
+<p align="center">
+  <sub>Windows is a preview that hasn't been tested on a real PC yet · <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip">Windows on ARM</a> · <a href="#-installing">How to open it</a></sub>
+</p>
 
-You can choose how it looks: a **notch**, a floating **Dynamic Island**, or a **Top Bar** that takes over the whole menu bar.
+<br>
 
-## Features
+<p align="center">
+  <img src="docs/readme/hero.svg" width="100%" alt="The notch opens with a bounce, shows the song that's playing with its artwork, side widgets fly out, then it tucks back in">
+</p>
 
-**Live activities**
-- What's playing, from Music, Spotify, YouTube or any app, with the album cover
-- Timers, downloads, screenshots, AirDrop, calls, battery, volume, brightness, Focus, headphones, mic and camera in use, and more
-- Claude Code and Cursor agents: see what they're doing, and Allow or Deny their requests from the notch
+<p align="center"><sub><i>An illustration of Brimly in motion.</i></sub></p>
 
-**Pages and tools**
-- Media controls, per-app volume and EQ, system stats and weather
-- Clipboard history, Timer, Stopwatch and Pomodoro, Pinned Apps
-- **Search** for anything on your Mac, plus a calculator, unit and currency converter, dictionary, translation and emoji search
-- **NotchBrowse**, a small browser that lives in the notch
-- **Notch Player** for your own videos and music
-- **WispAI**, an AI chat that runs entirely on your Mac
-- Quick Notes, Colour Picker, Rewind, Mirror (your camera), live captions and an internet speed test
-- **Notch to Notch**, a group chat with everyone running Brimly on the same Wi-Fi
-- Break reminders, a notch pet, notch eyes and hand gestures
+<br>
 
-You can switch every feature on or off in **Settings → Features**.
+## ✨ Hover. Bounce. Done.
 
-## Installing
+Brimly turns the empty space around your MacBook's notch into something you'll actually use. **Hover the notch and it springs open** with a soft, bouncy animation. Move away and everything melts back inside. No windows to manage, no menu bar clutter: just a small black shape that knows what's going on.
 
-**Mac:** unzip `Brimly-macOS.zip` and drag **Brimly** into Applications. Brimly isn't signed with an Apple developer account yet, so the first time you open it macOS will block it: open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Brimly, then confirm.
+<table>
+<tr>
+<td width="33%" valign="top">
 
-**Windows (preview):** unzip `Brimly-Windows-x64.zip` (or the ARM version for Snapdragon PCs) and double-click **Brimly.exe**. If Windows shows "Windows protected your PC", click **More info → Run anyway**. The Windows version hasn't been tested on a real PC yet; see `TESTING.md` inside the zip.
+### 🎵 It knows what's playing
+Album art in the notch, a waveform that moves with the music, and full controls one hover away. Works with Music, Spotify, YouTube and anything else.
 
-## Requirements
+</td>
+<td width="33%" valign="top">
 
-- A Mac with Apple silicon
-- Built and tested on macOS 27. The build targets macOS 14.2, but older versions haven't been tested.
-- Xcode Command Line Tools, to build it (`xcode-select --install`)
+### ⚡ It tells you things
+Timers, downloads, AirDrop, battery, headphones, your camera turning on. Little live activities pop out of the notch, then tuck themselves away.
 
-## Building
+</td>
+<td width="33%" valign="top">
+
+### 🧰 It's a toolbox
+Search, a clipboard history, a mini browser, notes, a colour picker, a speed test, your camera as a mirror. All right there at the top.
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 🎨 Three ways to wear it
+
+<p align="center">
+  <img src="docs/readme/styles.svg" width="100%" alt="Notch, Dynamic Island and Top Bar styles">
+</p>
+
+Pick a look in **Settings → Theme**, then make it yours: **Solid**, **Frosted** or **Liquid Glass**, and short, medium or long.
+
+<br>
+
+## 🧩 Everything inside
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🔴 Live activities
+- 🎧 **Now playing**, with the album cover and a live waveform
+- ⏱️ **Timers, stopwatch and Pomodoro**, counting down in the notch
+- 📥 **Downloads, screenshots and AirDrop** as they arrive
+- 🔋 **Battery, volume, brightness, headphones**
+- 🎙️ **Mic and camera in use**, so nothing listens without you knowing
+- 📅 **Meetings, reminders, calls and Focus**
+- 🤖 **Claude Code and Cursor**: watch your agents work, and tap **Allow** or **Deny** right from the notch
+
+</td>
+<td width="50%" valign="top">
+
+#### 🛠️ Pages and tools
+- 🔍 **Search** your whole Mac, plus sums, unit and currency conversion, a dictionary, translation and emoji
+- 🌐 **NotchBrowse**, a little browser that tucks into the notch when you minimise it
+- 🎬 **Notch Player** for your own videos and music
+- ✨ **WispAI**, an AI chat that runs entirely on your Mac
+- 📋 **Clipboard history** and 📌 **Pinned Apps**
+- 🎚️ **Per-app volume and EQ**, 📊 **system stats**, ⛅ **weather**
+- 📝 Quick Notes · 🎨 Colour Picker · ⏪ Rewind · 🪞 Mirror · 💬 Live captions · 🚀 Speed test
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 💬 Notch to Notch
+A group chat with everyone running Brimly on the same Wi‑Fi. Send a message or a quick ❤️ 😂 🔥 and it drops out of their notch.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🐾 Just for fun
+A notch pet that lives behind the notch, eyes that follow your mouse, hand gestures, and gentle break reminders.
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>Don't need something? Switch any feature off in <b>Settings → Features</b>.</sub></p>
+
+<br>
+
+## 🔒 Private by design
+
+<table>
+<tr>
+<td align="center" width="25%">🚫<br><b>No accounts</b></td>
+<td align="center" width="25%">📵<br><b>No ads or tracking</b></td>
+<td align="center" width="25%">🖥️<br><b>Runs on your Mac</b></td>
+<td align="center" width="25%">🆓<br><b>Free and open source</b></td>
+</tr>
+</table>
+
+Brimly has no analytics, and its developer runs no servers. Almost everything stays on your computer; the only things that go online are features that obviously need to (like weather or the speed test). Every permission is optional, and the first-run setup explains what each one is for. The full privacy policy is in the app under **Settings → Legal**.
+
+<br>
+
+## 📦 Installing
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🍎 Mac
+1. [Download `Brimly-macOS.zip`](https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-macOS.zip) and unzip it.
+2. Drag **Brimly** into **Applications** and open it.
+3. macOS will block it the first time, because Brimly isn't signed with an Apple developer account yet. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Brimly, then confirm.
+
+<sub>Needs a Mac with Apple silicon. Built and tested on macOS 27; it targets macOS 14.2, but older versions haven't been tested.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### 🪟 Windows <sup>preview</sup>
+1. [Download `Brimly-Windows-x64.zip`](https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-x64.zip) (or the [ARM version](https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip) for Snapdragon PCs) and unzip it.
+2. Double-click **Brimly.exe**.
+3. If you see "Windows protected your PC", click **More info → Run anyway**.
+
+<sub>⚠️ The Windows version builds, but it hasn't been tested on a real PC yet, so expect rough edges. <code>TESTING.md</code> inside the zip has the checklist, and <b>Settings → General → Save report</b> makes a file you can attach to an issue.</sub>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<details>
+<summary><b>🔧 Building it yourself</b></summary>
+
+<br>
+
+**Mac:** you'll need the Xcode Command Line Tools (`xcode-select --install`).
 
 ```bash
 ./build.sh
@@ -53,12 +183,12 @@ open Brimly.app
 
 `build.sh` compiles everything with `swiftc` (there's no Xcode project) and writes `Brimly.app` next to the script.
 
-The first time Brimly runs, a short setup walks you through the macOS permissions it needs. Every permission is optional, and each feature explains what it uses.
+**Windows:** the Windows version lives in `windows/` on the `windows-port` branch and needs the .NET 8 SDK. GitHub Actions builds it on every push; see `windows/README.md` there for details.
 
-## Privacy
+</details>
 
-Brimly has no accounts, ads, analytics or tracking, and its developer runs no servers. Almost everything stays on your Mac. The full privacy policy is in the app, under **Settings → Legal**.
+<br>
 
-## Licence
-
-Brimly is free software under the [GNU General Public License v3.0](LICENSE).
+<p align="center">
+  <sub>Brimly is free software under the <a href="LICENSE">GNU General Public License v3.0</a>.<br>Made with care for the little black shape at the top of your screen. 🖤</sub>
+</p>

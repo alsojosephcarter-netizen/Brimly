@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 345" width="1280" height="345" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- The three looks: Notch, Dynamic Island, Top Bar. Each one gently breathes open and closed. -->
+  <defs>
+    <linearGradient id="w1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b2156"/><stop offset="1" stop-color="#0d0b1a"/></linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f3b4a"/><stop offset="1" stop-color="#08111a"/></linearGradient>
+    <linearGradient id="w3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a1838"/><stop offset="1" stop-color="#140810"/></linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5fa2"/><stop offset="1" stop-color="#ffd166"/></linearGradient>
+    <clipPath id="c1"><rect x="20" y="20" width="390" height="240" rx="20"/></clipPath>
+    <clipPath id="c2"><rect x="445" y="20" width="390" height="240" rx="20"/></clipPath>
+    <clipPath id="c3"><rect x="870" y="20" width="390" height="240" rx="20"/></clipPath>
+    <filter id="sh" x="-30%" y="-30%" width="160%" height="200%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.6"/></filter>
+  </defs>
+
+  <rect width="1280" height="345" rx="28" fill="#0b0b10"/>
+
+  <!-- Notch -->
+  <g clip-path="url(#c1)">
+    <rect x="20" y="20" width="390" height="240" fill="url(#w1)"/>
+    <rect x="20" y="20" width="390" height="22" fill="#fff" opacity="0.07"/>
+    <rect x="150" y="0" width="130" height="44" rx="12" fill="#000" filter="url(#sh)">
+      <animate attributeName="width" dur="4s" repeatCount="indefinite" keyTimes="0;0.3;0.42;0.5;0.8;0.95;1" values="130;130;290;270;270;130;130" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.5 0 0.3 1;0 0 1 1"/>
+      <animate attributeName="x" dur="4s" repeatCount="indefinite" keyTimes="0;0.3;0.42;0.5;0.8;0.95;1" values="150;150;70;80;80;150;150" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.5 0 0.3 1;0 0 1 1"/>
+      <animate attributeName="height" dur="4s" repeatCount="indefinite" keyTimes="0;0.3;0.42;0.5;0.8;0.95;1" values="44;44;150;140;140;44;44" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.5 0 0.3 1;0 0 1 1"/>
+    </rect>
+  </g>
+  <rect x="20" y="20" width="390" height="240" rx="20" fill="none" stroke="#fff" stroke-opacity="0.12"/>
+
+  <!-- Dynamic Island -->
+  <g clip-path="url(#c2)">
+    <rect x="445" y="20" width="390" height="240" fill="url(#w2)"/>
+    <rect x="445" y="20" width="390" height="22" fill="#fff" opacity="0.07"/>
+    <rect x="575" y="50" width="130" height="34" rx="17" fill="#000" filter="url(#sh)">
+      <animate attributeName="width" dur="4s" begin="0.4s" repeatCount="indefinite" keyTimes="0;0.3;0.42;0.5;0.8;0.95;1" values="130;130;290;270;270;130;130" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.5 0 0.3 1;0 0 1 1"/>
+      <animate attributeName="x" dur="4s" begin="0.4s" repeatCount="indefinite" keyTimes="0;0.3;0.42;0.5;0.8;0.95;1" values="575;575;495;505;505;575;575" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.5 0 0.3 1;0 0 1 1"/>
+      <animate attributeName="height" dur="4s" begin="0.4s" repeatCount="indefinite" keyTimes="0;0.3;0.42;0.5;0.8;0.95;1" values="34;34;120;110;110;34;34" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.5 0 0.3 1;0 0 1 1"/>
+      <animate attributeName="rx" dur="4s" begin="0.4s" repeatCount="indefinite" keyTimes="0;0.3;0.42;0.5;0.8;0.95;1" values="17;17;34;30;30;17;17" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.5 0 0.3 1;0 0 1 1"/>
+    </rect>
+  </g>
+  <rect x="445" y="20" width="390" height="240" rx="20" fill="none" stroke="#fff" stroke-opacity="0.12"/>
+
+  <!-- Top Bar -->
+  <g clip-path="url(#c3)">
+    <rect x="870" y="20" width="390" height="240" fill="url(#w3)"/>
+    <rect x="870" y="20" width="390" height="30" fill="#000" filter="url(#sh)">
+      <animate attributeName="height" dur="4s" begin="0.8s" repeatCount="indefinite" keyTimes="0;0.3;0.42;0.5;0.8;0.95;1" values="30;30;160;150;150;30;30" calcMode="spline" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.5 0 0.3 1;0 0 1 1"/>
+    </rect>
+    <rect x="884" y="28" width="14" height="14" rx="4" fill="url(#art)"/>
+    <text x="906" y="40" fill="#fff" font-size="11" opacity="0.8">Midnight Drive</text>
+    <text x="1246" y="40" fill="#fff" font-size="11" opacity="0.7" text-anchor="end">9:41</text>
+  </g>
+  <rect x="870" y="20" width="390" height="240" rx="20" fill="none" stroke="#fff" stroke-opacity="0.12"/>
+
+  <g fill="#fff" text-anchor="middle">
+    <text x="215" y="296" font-size="20" font-weight="700">Notch</text>
+    <text x="215" y="320" font-size="14" opacity="0.55">Grows out of the real notch</text>
+    <text x="640" y="296" font-size="20" font-weight="700">Dynamic Island</text>
+    <text x="640" y="320" font-size="14" opacity="0.55">A floating pill below the menu bar</text>
+    <text x="1065" y="296" font-size="20" font-weight="700">Top Bar</text>
+    <text x="1065" y="320" font-size="14" opacity="0.55">Takes over the whole menu bar</text>
+  </g>
+</svg>
