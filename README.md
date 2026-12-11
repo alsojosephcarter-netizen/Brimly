@@ -1,5 +1,13 @@
 # Brimly
 
+<p align="center">
+  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-macOS.zip"><img src="https://img.shields.io/badge/Download_for-macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS" height="44"></a>
+  &nbsp;
+  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-x64.zip"><img src="https://img.shields.io/badge/Download_for-Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Download for Windows" height="44"></a>
+</p>
+
+<p align="center"><sub>macOS: Apple silicon · Windows: preview, not tested on a real PC yet (<a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip">ARM version</a>) · <a href="#installing">How to open it</a></sub></p>
+
 Brimly turns the notch on your MacBook into a home for live activities, controls and quick tools. Hover the notch and it opens with a bouncy animation. Move away and it tucks itself back in.
 
 You can choose how it looks: a **notch**, a floating **Dynamic Island**, or a **Top Bar** that takes over the whole menu bar.
@@ -23,6 +31,12 @@ You can choose how it looks: a **notch**, a floating **Dynamic Island**, or a **
 - Break reminders, a notch pet, notch eyes and hand gestures
 
 You can switch every feature on or off in **Settings → Features**.
+
+## Installing
+
+**Mac:** unzip `Brimly-macOS.zip` and drag **Brimly** into Applications. Brimly isn't signed with an Apple developer account yet, so the first time you open it macOS will block it: open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Brimly, then confirm.
+
+**Windows (preview):** unzip `Brimly-Windows-x64.zip` (or the ARM version for Snapdragon PCs) and double-click **Brimly.exe**. If Windows shows "Windows protected your PC", click **More info → Run anyway**. The Windows version hasn't been tested on a real PC yet; see `TESTING.md` inside the zip.
 
 ## Requirements
 
