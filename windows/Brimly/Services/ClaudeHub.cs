@@ -50,7 +50,7 @@ public sealed class ClaudeHub
     public readonly List<ClaudeSession> Sessions = new();
     public readonly List<ClaudeAsk> Asks = new();
     public bool Installed, CursorInstalled;
-    public string Task = "";
+    public string TaskText = "";
     public string? Project = Store.Load<string?>("claude.project", null);
     public string? Message;
     public bool CursorGate { get => Store.Load("claude.cursorGate", false); set { Store.Save("claude.cursorGate", value); if (CursorInstalled) SetCursorConnected(true); } }
@@ -524,7 +524,7 @@ public sealed class ClaudeHub
     /// Starts the chosen AI app on the task, in the chosen project, in a new terminal window.
     public void StartTask()
     {
-        var text = Task.Trim();
+        var text = TaskText.Trim();
         if (text.Length == 0) return;
         if (Project == null) { Message = "Pick a project folder first."; model?.Notify(); return; }
         switch (Prefs.S.AiTool)
@@ -542,7 +542,7 @@ public sealed class ClaudeHub
                 {
                     ClipboardWatch.CopyText(text);
                     Process.Start(new ProcessStartInfo(app, "\"" + Project + "\"") { UseShellExecute = true });
-                    Task = ""; Message = "Opened in Cursor. Your task is copied: press Ctrl+L, then Ctrl+V.";
+                    TaskText = ""; Message = "Opened in Cursor. Your task is copied: press Ctrl+L, then Ctrl+V.";
                     model?.BeginClose();
                 }
                 else Message = "Cursor isn't installed on this PC.";
@@ -565,7 +565,7 @@ public sealed class ClaudeHub
                 : new ProcessStartInfo("powershell.exe", $"-NoExit -EncodedCommand {encoded}") { WorkingDirectory = dir };
             psi.UseShellExecute = true;
             Process.Start(psi);
-            Task = ""; Message = done;
+            TaskText = ""; Message = done;
             model?.BeginClose();
         }
         catch (Exception e) { Message = "Couldn't start: " + e.Message; }

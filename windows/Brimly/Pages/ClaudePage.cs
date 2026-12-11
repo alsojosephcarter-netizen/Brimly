@@ -25,10 +25,10 @@ public sealed class ClaudePage : NotchPage
 
     public override FrameworkElement Build()
     {
-        task.TextChanged += (_, _) => Hub.Task = task.Text;
+        task.TextChanged += (_, _) => Hub.TaskText = task.Text;
         task.KeyDown += (_, e) =>
         {
-            if (e.Key == Windows.System.VirtualKey.Enter) { Hub.StartTask(); task.Text = Hub.Task; e.Handled = true; }
+            if (e.Key == Windows.System.VirtualKey.Enter) { Hub.StartTask(); task.Text = Hub.TaskText; e.Handled = true; }
             if (e.Key == Windows.System.VirtualKey.Escape) M.Open(Page.Home);
         };
         Update();
@@ -154,11 +154,11 @@ public sealed class ClaudePage : NotchPage
         proj.VerticalAlignment = VerticalAlignment.Center;
         g.Children.Add(proj);
         task.PlaceholderText = $"Ask {(t == AITool.Claude ? "Claude" : t.ToString())} to do something…";
-        task.Text = Hub.Task;
+        task.Text = Hub.TaskText;
         if (task.Parent is Panel old) old.Children.Remove(task);
         Grid.SetColumn(task, 1); g.Children.Add(task);
         var go = new Border { Width = 26, Height = 26, CornerRadius = new CornerRadius(13), Child = P.Center(Ui.Icon(G.Up, 12, C.White)) };
-        var goBtn = Ui.Tap(go, () => { Hub.StartTask(); task.Text = Hub.Task; }, C.A(ClaudeMark.ColorOf(t), 0.85), ClaudeMark.ColorOf(t), 1.08);
+        var goBtn = Ui.Tap(go, () => { Hub.StartTask(); task.Text = Hub.TaskText; }, C.A(ClaudeMark.ColorOf(t), 0.85), ClaudeMark.ColorOf(t), 1.08);
         goBtn.VerticalAlignment = VerticalAlignment.Center;
         Grid.SetColumn(goBtn, 2); g.Children.Add(goBtn);
         return g;
