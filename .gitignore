@@ -1,0 +1,6 @@
+# Built app (made by ./build.sh)
+*.app/
+Icon/AppIcon.iconset/
+
+# macOS
+.DS_Store
