@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234 30" width="234" height="30" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <rect x="0.75" y="0.75" width="232.3" height="28.5" rx="14.25" fill="#16181d" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <circle cx="15" cy="15" r="4.5" fill="#e5e7eb"/>
+  <circle cx="15" cy="15" r="4.5" fill="#e5e7eb" opacity="0.5"><animate attributeName="r" dur="2.4s" repeatCount="indefinite" values="4.5;8;4.5"/><animate attributeName="opacity" dur="2.4s" repeatCount="indefinite" values="0.5;0;0.5"/></circle>
+  <text x="27" y="19.5" fill="#e8eaee" font-size="12.5" font-weight="600">macOS 14.2+ · Apple silicon</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 86" width="312" height="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ea6ff"/><stop offset="1" stop-color="#0063d1"/></linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="8" y="8" width="296" height="66" rx="22"/></clipPath>
+    <filter id="sh" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.28"/></filter>
+  </defs>
+  <rect x="8" y="8" width="296" height="66" rx="22" fill="url(#bg)" filter="url(#sh)"/>
+  <g clip-path="url(#clip)">
+    <rect x="8" y="8" width="296" height="66" fill="url(#gloss)"/>
+    <rect x="-140" y="0" width="110" height="86" fill="url(#shine)" transform="skewX(-20)">
+      <animate attributeName="x" dur="4.5s" begin="0.4s" repeatCount="indefinite" keyTimes="0;0.35;1" values="-140;372;372"/>
+    </rect>
+  </g>
+  <rect x="8.75" y="8.75" width="294.5" height="64.5" rx="21.25" fill="none" stroke="#0a5bb8" stroke-width="1.5"/>
+  <g transform="translate(30 41.0)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="-14" width="13" height="13" rx="2"/><rect x="20" y="-14" width="13" height="13" rx="2"/><rect x="3" y="3" width="13" height="13" rx="2"/><rect x="20" y="3" width="13" height="13" rx="2"/></g>
+  <text x="82" y="36.0" fill="#d6ebff" font-size="13" font-weight="600" letter-spacing="0.3">Download for</text>
+  <text x="82" y="58.0" fill="#ffffff" font-size="22" font-weight="800" letter-spacing="-0.2">Windows</text>
+  <g transform="translate(274 41.0)" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.75">
+    <path d="M0 -9 v14 M-6 0 l6 6 l6 -6 M-8 10 h16"/>
+  </g>
+</svg>

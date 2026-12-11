@@ -10,21 +10,20 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-macOS.zip"><img src="https://img.shields.io/badge/Download_for-macOS-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download for macOS" height="44"></a>
-  &nbsp;
-  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-x64.zip"><img src="https://img.shields.io/badge/Download_for-Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white" alt="Download for Windows" height="44"></a>
+  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-macOS.zip"><img src="docs/readme/btn-macos.svg" height="78" alt="Download for macOS"></a>
+  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-x64.zip"><img src="docs/readme/btn-windows.svg" height="78" alt="Download for Windows"></a>
+  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip"><img src="docs/readme/btn-windows-arm.svg" height="78" alt="Download for Windows on ARM"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/v/release/alsojosephcarter-netizen/Brimly?style=flat-square&label=version&color=ff5fa2" alt="Latest version">
-  <img src="https://img.shields.io/badge/macOS-14.2%2B%20·%20Apple%20silicon-111?style=flat-square" alt="macOS 14.2+ on Apple silicon">
-  <img src="https://img.shields.io/badge/Windows-preview-0078D4?style=flat-square" alt="Windows preview">
-  <img src="https://img.shields.io/badge/tracking-none-30d158?style=flat-square" alt="No tracking">
-  <img src="https://img.shields.io/github/license/alsojosephcarter-netizen/Brimly?style=flat-square&color=8b5cf6" alt="GPL-3.0 licence">
+  <img src="docs/readme/badge-macos.svg" height="26" alt="macOS 14.2+ on Apple silicon">
+  <img src="docs/readme/badge-windows.svg" height="26" alt="Windows preview">
+  <img src="docs/readme/badge-tracking.svg" height="26" alt="No tracking">
+  <a href="LICENSE"><img src="docs/readme/badge-license.svg" height="26" alt="Free, GPL-3.0"></a>
 </p>
 
 <p align="center">
-  <sub>Windows is a preview that hasn't been tested on a real PC yet · <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip">Windows on ARM</a> · <a href="#-installing">How to open it</a></sub>
+  <sub>Windows on ARM is for Snapdragon PCs · The Windows version is a preview that hasn't been tested on a real PC yet · <a href="#-installing">How to open it</a></sub>
 </p>
 
 <br>
