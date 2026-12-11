@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-macOS.zip"><img src="docs/readme/btn-macos.svg" height="78" alt="Download for macOS"></a>
-  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-x64.zip"><img src="docs/readme/btn-windows.svg" height="78" alt="Download for Windows"></a>
-  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip"><img src="docs/readme/btn-windows-arm.svg" height="78" alt="Download for Windows on ARM"></a>
+  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-macOS.zip"><img src="docs/readme/btn-macos.svg" height="64" alt="Download for macOS"></a>
+  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-x64.zip"><img src="docs/readme/btn-windows.svg" height="64" alt="Download for Windows"></a>
+  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip"><img src="docs/readme/btn-windows-arm.svg" height="64" alt="Download for Windows on ARM"></a>
 </p>
 
 <p align="center">
