@@ -136,12 +136,12 @@ public static class PinnedApps
 // ---------------------------------------------------------------- Colour picker
 public enum ColorFormat { Hex, RGB, HSL }
 
-/// Pick any colour on screen (ColorPicker in Colors.swift). macOS has a built-in magnifier for
+/// Pick any colour on screen (ScreenColorPicker in Colors.swift). macOS has a built-in magnifier for
 /// this; on Windows Brimly shows its own small loupe beside the pointer. Click to pick, Esc or
 /// right-click to cancel.
-public sealed class ColorPicker
+public sealed class ScreenColorPicker
 {
-    public static ColorPicker Shared { get; } = new();
+    public static ScreenColorPicker Shared { get; } = new();
     public List<string> Recent = Store.Load("colors.recent", new List<string>());
     public ColorFormat Format = Store.Load("colors.format", ColorFormat.Hex);
     public bool Picking { get; private set; }

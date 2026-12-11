@@ -27,5 +27,4 @@ public sealed class ClaudeHub
 public static class ClaudeMark { public static FrameworkElement Make(double size, AITool tool, bool spinning) => Ui.Icon(G.Sparkle, size, C.ClaudeOrange); }
 public sealed record Peer(string Id, string Name);
 public sealed class Nearby { public static Nearby Shared { get; } = new(); public List<Peer> Peers = new(); public void Start() { } public void Stop() { } }
-public sealed class NotchSearch { public static NotchSearch Shared { get; } = new(); public void Clear() { } }
 public static class Browser { public static void Open(string url) => Shell.Open(url); }

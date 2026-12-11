@@ -217,7 +217,7 @@ public sealed class ColorsPage : NotchPage
 
     public override void Update()
     {
-        var cp = ColorPicker.Shared;
+        var cp = ScreenColorPicker.Shared;
         var s = string.Join(",", cp.Recent) + cp.Format + Prefs.S.TopBar;
         if (s == sig) return;
         sig = s;
@@ -264,7 +264,7 @@ public sealed class ColorsPage : NotchPage
             var label = Ui.Text(hex, 9, FontWeights.Medium, C.W(0.7)); label.FontFamily = Ui.Mono; label.HorizontalAlignment = HorizontalAlignment.Center;
             var v = Ui.V(3, sw, label);
             var h = hex;
-            ToolTipService.SetToolTip(v, ColorPicker.Text(hex, cp.Format));
+            ToolTipService.SetToolTip(v, ScreenColorPicker.Text(hex, cp.Format));
             var cell = Ui.Tap(v, () =>
             {
                 cp.Copy(h);

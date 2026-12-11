@@ -21,6 +21,7 @@ public static class Pages
             Page.Rewind => new RewindPage(),
             Page.Volume => new VolumePage(),
             Page.Speed => new SpeedPage(),
+            Page.Search => new SearchPage(),
             _ => new MissingPage(Title(p)),
         };
         page.Attach(m);
