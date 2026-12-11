@@ -79,6 +79,7 @@ public sealed class Media
     public async void Refresh()
     {
         if (m == null) return;
+        if (NotchPlayer.Shared.Current != null) return;      // Notch Player owns the media controls while it plays
         if (reading) { again = true; return; }
         reading = true;
         try
@@ -171,12 +172,13 @@ public sealed class Media
         return Windows.UI.Color.FromArgb(255, (byte)Math.Min(255, rr * k), (byte)Math.Min(255, gg * k), (byte)Math.Min(255, bb * k));
     }
 
-    public async void PlayPause() { try { if (session != null) await session.TryTogglePlayPauseAsync(); else Native.PressKey(0xB3); } catch { } }
-    public async void Next() { try { if (session != null) await session.TrySkipNextAsync(); else Native.PressKey(0xB0); } catch { } }
-    public async void Previous() { try { if (session != null) await session.TrySkipPreviousAsync(); else Native.PressKey(0xB1); } catch { } }
+    public async void PlayPause() { if (NotchPlayer.Shared.Current != null) { NotchPlayer.Shared.Toggle(); return; } try { if (session != null) await session.TryTogglePlayPauseAsync(); else Native.PressKey(0xB3); } catch { } }
+    public async void Next() { if (NotchPlayer.Shared.Current != null) { NotchPlayer.Shared.Next(); return; } try { if (session != null) await session.TrySkipNextAsync(); else Native.PressKey(0xB0); } catch { } }
+    public async void Previous() { if (NotchPlayer.Shared.Current != null) { NotchPlayer.Shared.Previous(); return; } try { if (session != null) await session.TrySkipPreviousAsync(); else Native.PressKey(0xB1); } catch { } }
 
     public async void Seek(double fraction)
     {
+        if (NotchPlayer.Shared.Current is { } np) { NotchPlayer.Shared.Seek(Math.Clamp(fraction, 0, 1) * np.Duration); return; }
         if (session == null || m.Duration <= 0) return;
         var to = Math.Clamp(fraction, 0, 1) * m.Duration;
         try
@@ -191,6 +193,7 @@ public sealed class Media
     /// Brings the playing app to the front.
     public void OpenPlayer()
     {
+        if (NotchPlayer.Shared.Current != null) { m.Open(Page.Player); return; }
         var id = m.PlayerId ?? "";
         try
         {

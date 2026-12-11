@@ -110,7 +110,7 @@ public sealed class MirrorPage : NotchPage
         {
             var secs = (DateTime.Now - s).TotalSeconds;
             var t = Ui.H(4, new Ellipse { Width = 6, Height = 6, Fill = Ui.B(C.Red), Opacity = (int)(secs * 2) % 2 == 0 ? 1 : 0.3 },
-                         Ui.Text(NotchModel.Clock(secs), 11, FontWeights.SemiBold));
+                         Ui.Text(Ui.Clock(secs), 11, FontWeights.SemiBold));
             t.HorizontalAlignment = HorizontalAlignment.Right; t.VerticalAlignment = VerticalAlignment.Center;
             Grid.SetColumn(t, 6); bar.Children.Add(t);
         }

@@ -24,6 +24,8 @@ public static class Pages
             Page.Search => new SearchPage(),
             Page.Mirror => new MirrorPage(),
             Page.Browse => new BrowsePage(),
+            Page.Nearby => new NearbyPage(),
+            Page.Player => new PlayerPage(),
             _ => new MissingPage(Title(p)),
         };
         page.Attach(m);

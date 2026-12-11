@@ -5,13 +5,6 @@ using Windows.Foundation;
 
 namespace Brimly.Services;
 
-public sealed class NotchPlayer
-{
-    public static NotchPlayer Shared { get; } = new();
-    public bool HasVideo, ShowLibrary, Playing;
-    public Size VideoSize() => new(360, 200);
-    public void Stop() { }
-}
 public sealed record ClaudeSession(string Id, AITool Tool);
 public sealed class ClaudeHub
 {
@@ -24,5 +17,3 @@ public sealed class ClaudeHub
     public IEnumerable<(FrameworkElement el, bool star)> Card(string id, NotchModel m) { yield break; }
 }
 public static class ClaudeMark { public static FrameworkElement Make(double size, AITool tool, bool spinning) => Ui.Icon(G.Sparkle, size, C.ClaudeOrange); }
-public sealed record Peer(string Id, string Name);
-public sealed class Nearby { public static Nearby Shared { get; } = new(); public List<Peer> Peers = new(); public void Start() { } public void Stop() { } }
