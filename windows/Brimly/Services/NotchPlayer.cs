@@ -163,9 +163,10 @@ public sealed class NotchPlayer
     public Size VideoSize(int? step = null)
     {
         double aspect = Current is { Width: > 0, Height: > 0 } c ? c.Width / c.Height : 16.0 / 9;
-        var scr = Monitors.Size();
+        var win = NotchWindow.Instance;
+        double roomW = win?.RoomW ?? 1300, roomH = win?.RoomH ?? 780;
         double bar = NotchModel.BarHeight;
-        double maxW = scr.Width - 80, maxH = scr.Height * 0.86 - bar - 52 - 10;
+        double maxW = roomW - 80, maxH = roomH - 40 - bar - 52 - 10;
         double w = BaseWidth * Steps[Math.Clamp(step ?? Scale, 0, Steps.Length - 1)];
         if (w > maxW) w = maxW;
         if (w / aspect > maxH) w = maxH * aspect;

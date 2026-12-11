@@ -50,7 +50,7 @@ public sealed class Nearby
             }
             catch { }
             listener = new StreamSocketListener();
-            listener.ConnectionReceived += (_, e) => _ = Receive(e.Socket);
+            listener.ConnectionReceived += (s, e) => { var t = Receive(e.Socket); };
             await listener.BindServiceNameAsync("");      // any free port
             int port = int.Parse(listener.Information.LocalPort);
             // The Mac names the service after the computer. A DNS-SD name can't contain dots.

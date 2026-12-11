@@ -26,6 +26,7 @@ public static class Pages
             Page.Browse => new BrowsePage(),
             Page.Nearby => new NearbyPage(),
             Page.Player => new PlayerPage(),
+            Page.Claude => new ClaudePage(),
             _ => new MissingPage(Title(p)),
         };
         page.Attach(m);

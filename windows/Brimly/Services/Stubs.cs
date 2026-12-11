@@ -5,15 +5,3 @@ using Windows.Foundation;
 
 namespace Brimly.Services;
 
-public sealed record ClaudeSession(string Id, AITool Tool);
-public sealed class ClaudeHub
-{
-    public static ClaudeHub Shared { get; } = new();
-    public IEnumerable<ClaudeSession> Working => Array.Empty<ClaudeSession>();
-    public IEnumerable<ClaudeSession> Shown => Array.Empty<ClaudeSession>();
-    public List<object> Asks = new();
-    public void Start(NotchModel m) { }
-    public string CardSignature(string id) => id;
-    public IEnumerable<(FrameworkElement el, bool star)> Card(string id, NotchModel m) { yield break; }
-}
-public static class ClaudeMark { public static FrameworkElement Make(double size, AITool tool, bool spinning) => Ui.Icon(G.Sparkle, size, C.ClaudeOrange); }

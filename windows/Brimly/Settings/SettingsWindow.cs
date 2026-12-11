@@ -1,6 +1,7 @@
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 using Brimly.Notch;
+using Brimly.Services;
 using static Brimly.Settings.Kit;
 
 namespace Brimly.Settings;
@@ -56,6 +57,9 @@ public sealed class SettingsWindow : Window
         }
         catch (Exception e) { Log.Error($"Settings {tab}: {e}"); nav.Content = Page(Note("This tab failed to load: " + e.Message)); }
     }
+
+    /// Redraws the AI tab after a change (connecting an agent, picking a model…).
+    void Rebuild() => DispatcherQueue.TryEnqueue(() => Build("AI"));
 
     static Prefs P => Prefs.S;
     static void Save() => Prefs.Save();
@@ -150,12 +154,52 @@ public sealed class SettingsWindow : Window
             Section("AI button",
                 Row("Show the AI button", Switch(P.ShowAIButton, v => P.Set(Feature.Ai, v)), "On the home row of the open notch."),
                 Row("The AI button opens", Choice(P.AiTool, tools, Names.Of, v => { P.AiTool = v; Save(); NotchModel.Shared?.Notify(); }))),
-            Section("Coding agents",
-                Row("Claude Code, Codex and Cursor", null,
-                    "Brimly can show what your coding agent is doing and let you answer its questions from the notch. Setting this up arrives in a later test build of the Windows version.")),
-            Section("WispAI",
-                Row("WispAI", null,
-                    "A small AI that runs on your PC. It arrives in a later test build of the Windows version.")));
+            ClaudeSection(),
+            CursorSection(),
+            Section("Codex",
+                Row("Codex", null, ClaudeHub.FindTool("codex") == null ? "Not installed on this PC" : "Installed ✓ · the AI button can start Codex tasks in a terminal.")),
+            WispSection());
+    }
+
+    FrameworkElement ClaudeSection()
+    {
+        var hub = ClaudeHub.Shared;
+        return Section("Claude Code",
+            Row("Show Claude Code sessions in the notch", Switch(hub.Installed, v => { hub.SetConnected(v); Rebuild(); }),
+                "Adds a small hook to Claude Code's settings (.claude\\settings.json in your user folder); a backup is saved first. See what it's doing and tap Allow / Deny in the notch."),
+            Row("Claude Code", null, ClaudeHub.FindTool("claude") == null ? "Not found on this PC (the hook still works once you install it)." : "Installed ✓"));
+    }
+
+    FrameworkElement CursorSection()
+    {
+        var hub = ClaudeHub.Shared;
+        return Section("Cursor",
+            Row("Show Cursor's agent in the notch", Switch(hub.CursorInstalled, v => { hub.SetCursorConnected(v); Rebuild(); }),
+                "Adds a small hook to Cursor (.cursor\\hooks.json in your user folder); a backup is saved first. Restart Cursor afterwards."),
+            Row("Ask me in the notch before Cursor runs commands", Switch(hub.CursorGate, v => hub.CursorGate = v, hub.CursorInstalled), null));
+    }
+
+    FrameworkElement WispSection()
+    {
+        var w = WispEngine.Shared;
+        w.Prepare();
+        var spec = w.Spec;
+        var models = WispModel.All;
+        string status = w.State switch
+        {
+            WispState.Ready => "Ready ✓", WispState.Loading => $"Loading {(int)(w.Progress * 100)}%", WispState.NotDownloaded => "Not downloaded yet",
+            WispState.Failed => w.Problem, _ => "Checking…",
+        };
+        var buttons = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 8 };
+        if (w.State is WispState.NotDownloaded or WispState.Failed) buttons.Children.Add(Button(w.State == WispState.Failed ? "Try again" : "Download", () => { w.Load(); Rebuild(); }));
+        if (w.Downloaded.Contains(w.ModelId)) buttons.Children.Add(Button("Delete download", () => { w.Delete(w.ModelId); Ui.Delay(1, Rebuild); }));
+        return Section("WispAI",
+            Row("Model", Choice(spec, models, m => $"{m.Tier} · {m.Name}{(w.Downloaded.Contains(m.Id) ? "  ✓" : "")}", m => { w.ModelId = m.Id; Rebuild(); }), null),
+            Row("About", null, spec.About + (spec.TooBig ? $" It may not fit this PC's {Math.Round(WispModel.PcMemoryGB)} GB of memory." : "")),
+            Row("Size", null, $"Download {spec.Download} · needs {spec.Memory} of memory while it runs"),
+            Row("Status", buttons, status),
+            Row("Chats", Button("Clear all chats", () => { w.ClearChats(); }), "Chats are only saved on this PC."),
+            Row("", null, "WispAI runs a language model on this PC's graphics card through WebGPU in Microsoft Edge WebView2, the same way the WispAI web app does. The model downloads once from Hugging Face; after that, chats work offline and never leave your PC."));
     }
 
     // ---------- Fun ----------

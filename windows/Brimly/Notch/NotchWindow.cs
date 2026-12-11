@@ -34,6 +34,8 @@ public sealed class NotchWindow
 
     public IntPtr Handle => hwnd;
     public double Scale => scale;
+    /// The space the notch can grow into, in screen points (the window's size).
+    public double RoomW = 1300, RoomH = 780;
     public RECT Monitor => monitorRect;
 
     public void Start()
@@ -110,6 +112,7 @@ public sealed class NotchWindow
         var r = mi.rcMonitor;
         double dipW = Prefs.S.TopBar ? r.Width / s : Math.Min(1300, r.Width / s);
         double dipH = Math.Min(780, r.Height / s);
+        RoomW = dipW; RoomH = dipH;
         int pw = (int)Math.Round(dipW * s), ph = (int)Math.Round(dipH * s);
         int x = r.Left + (r.Width - pw) / 2, y = r.Top;
         bool moved = monitor != mon || Math.Abs(scale - s) > 0.001 || placed.Left != x || placed.Width != pw || placed.Height != ph;

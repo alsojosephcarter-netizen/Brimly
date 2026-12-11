@@ -39,6 +39,9 @@ public static class Shutdown
     {
         try { MicMute.Shared.RestoreOnQuit(); } catch { }      // never leave the mic muted after Brimly quits
         try { Notes.Shared.Flush(); } catch { }
+        try { WispEngine.Shared.Flush(); } catch { }
+        try { NotchPlayer.Shared.Player.Pause(); } catch { }
+        try { Nearby.Shared.Stop(); } catch { }
         try { Tray.Stop(); } catch { }
         try { Nearby.Shared.Stop(); } catch { }
         try { Notch.NotchWindow.Instance?.Shutdown(); } catch { }
