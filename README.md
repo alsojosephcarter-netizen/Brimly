@@ -66,6 +66,16 @@ Search, a clipboard history, a mini browser, notes, a colour picker, a speed tes
 
 <br>
 
+## 🔴 Live activities that actually feel live
+
+<p align="center">
+  <img src="docs/readme/activities.svg" width="100%" alt="The notch pops out one live activity after another: charging, AirPods connected, AirDrop, a timer, Claude asking to run a command, and a message from a friend">
+</p>
+
+Things happen, and the notch tells you, then gets out of the way. Charging, AirPods, AirDrop, timers, your coding agent asking for permission, a message from a friend. **Tap ✓ or ✕ to answer Claude without leaving what you're doing.**
+
+<br>
+
 ## 🎨 Three ways to wear it
 
 <p align="center">
@@ -73,6 +83,16 @@ Search, a clipboard history, a mini browser, notes, a colour picker, a speed tes
 </p>
 
 Pick a look in **Settings → Theme**, then make it yours: **Solid**, **Frosted** or **Liquid Glass**, and short, medium or long.
+
+<br>
+
+## 🔍 Search that answers back
+
+<p align="center">
+  <img src="docs/readme/search.svg" width="100%" alt="Typing 5 km in miles shows 3.107 mi; typing emoji party shows party emoji to copy">
+</p>
+
+Find any app, file or folder, or just ask: `12% of 80`, `5 km in miles`, `20 usd in eur`, `define serendipity`, `translate good morning to spanish`, `emoji party`. Press **Enter** and the answer's on your clipboard.
 
 <br>
 
@@ -122,6 +142,18 @@ A notch pet that lives behind the notch, eyes that follow your mouse, hand gestu
 </table>
 
 <p align="center"><sub>Don't need something? Switch any feature off in <b>Settings → Features</b>.</sub></p>
+
+<br>
+
+## 💬 Notch to Notch
+
+<p align="center">
+  <img src="docs/readme/n2n.svg" width="100%" alt="A message flies from a MacBook's notch to a Windows PC's notch, and a heart flies back">
+</p>
+
+Everyone running Brimly on the same Wi‑Fi joins one little group chat. Messages drop out of the notch and vanish when you're done. No accounts, no servers: it all stays on your network.
+
+<p align="center"><sub>Mac to Mac works today. Mac ↔ Windows uses the same protocol, but it's part of the untested Windows preview.</sub></p>
 
 <br>
 
@@ -185,6 +217,46 @@ open Brimly.app
 
 **Windows:** the Windows version lives in `windows/` on the `windows-port` branch and needs the .NET 8 SDK. GitHub Actions builds it on every push; see `windows/README.md` there for details.
 
+</details>
+
+<br>
+
+## 🙋 Questions
+
+<details>
+<summary><b>Does it work on Macs without a notch?</b></summary>
+<br>
+Yes. On a Mac without a notch, pick <b>Dynamic Island</b> or <b>Top Bar</b> in Settings → Theme and it fits right in.
+</details>
+
+<details>
+<summary><b>Will it slow my Mac down or drain the battery?</b></summary>
+<br>
+Brimly sits quietly until something happens. Things like the camera, WispAI and the speed test only run while you're using them, and you can switch off anything you don't need in Settings → Features.
+</details>
+
+<details>
+<summary><b>Why does macOS say it can't check the app?</b></summary>
+<br>
+Brimly isn't signed with a paid Apple developer account yet, so macOS can't verify who made it. Allow it once in <b>System Settings → Privacy & Security → Open Anyway</b>. The full source code is right here if you'd like to check it, or build it yourself.
+</details>
+
+<details>
+<summary><b>Is the Windows version ready?</b></summary>
+<br>
+It's a preview. Every feature Windows allows has been written, and it builds cleanly, but it hasn't been tested on a real PC yet. A few Mac features can't exist on Windows (like hand gestures, or reading your calendar from an unsigned app); those are listed, never faked. Found a problem? Use <b>Settings → General → Save report</b> and open an issue.
+</details>
+
+<details>
+<summary><b>Does WispAI send my chats anywhere?</b></summary>
+<br>
+No. WispAI downloads its model once, then runs entirely on your own computer's graphics chip. Your chats never leave it.
+</details>
+
+<details>
+<summary><b>How do I uninstall it?</b></summary>
+<br>
+Right-click the notch and choose <b>Quit Brimly</b>, then drag Brimly to the Bin. If you connected Claude Code or Cursor, switch that off in Settings → AI first so their settings go back to normal.
 </details>
 
 <br>

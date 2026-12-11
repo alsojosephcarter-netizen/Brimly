@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 330" width="1280" height="330" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Illustration: Brimly's Search answers sums, conversions and emoji right in the notch. -->
+  <defs>
+    <clipPath id="screen"><rect width="1280" height="330" rx="28"/></clipPath>
+    <radialGradient id="wall" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#143b36"/><stop offset="0.6" stop-color="#0a1414"/><stop offset="1" stop-color="#050708"/></radialGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+    <filter id="shadow" x="-30%" y="-40%" width="160%" height="200%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000" flood-opacity="0.6"/></filter>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="1280" height="330" fill="url(#wall)"/>
+    <circle cx="200" cy="320" r="170" fill="#63e6be" opacity="0.18" filter="url(#blur)"/>
+    <circle cx="1100" cy="300" r="170" fill="#ffd60a" opacity="0.12" filter="url(#blur)"/>
+    <rect width="1280" height="38" fill="#fff" opacity="0.06"/>
+    <rect x="260" y="-40" width="760" height="330" rx="38" fill="#000" filter="url(#shadow)"/>
+    <rect x="300" y="56" width="680" height="46" rx="13" fill="#fff" opacity="0.1"/>
+    <rect x="300" y="56" width="680" height="46" rx="13" fill="none" stroke="#63e6be" stroke-opacity="0.45" stroke-width="1.5"/>
+    <circle cx="328" cy="77" r="8" fill="none" stroke="#63e6be" stroke-width="2.6"/>
+    <path d="M334 83 l7 7" stroke="#63e6be" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0.35">Search apps, files, sums, emoji…
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete"
+        keyTimes="0;0.0500;0.4667;0.5000;0.9667" values="0.35;0;0.35;0;0.35"/>
+    </text>
+    <rect x="300" y="114" width="48" height="30" rx="15" fill="#63e6be" opacity="1"/>
+    <text x="324" y="134" fill="#000" font-size="13.5" font-weight="600" text-anchor="middle" opacity="1">All</text>
+    <rect x="356" y="114" width="56" height="30" rx="15" fill="#fff" opacity="0.1"/>
+    <text x="384" y="134" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle" opacity="0.8">Apps</text>
+    <rect x="420" y="114" width="65" height="30" rx="15" fill="#fff" opacity="0.1"/>
+    <text x="453" y="134" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle" opacity="0.8">Files</text>
+    <rect x="493" y="114" width="82" height="30" rx="15" fill="#fff" opacity="0.1"/>
+    <text x="534" y="134" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle" opacity="0.8">Folders</text>
+    <rect x="583" y="114" width="99" height="30" rx="15" fill="#fff" opacity="0.1"/>
+    <text x="633" y="134" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle" opacity="0.8">Downloads</text>
+    <rect x="691" y="114" width="74" height="30" rx="15" fill="#fff" opacity="0.1"/>
+    <text x="728" y="134" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle" opacity="0.8">Images</text>
+    <rect x="772" y="114" width="65" height="30" rx="15" fill="#fff" opacity="0.1"/>
+    <text x="805" y="134" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle" opacity="0.8">Music</text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0500;0.0583" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 <tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0583;0.0667" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 k<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0667;0.0750" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0750;0.0833" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km <tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0833;0.0917" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km i<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0917;0.1000" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km in<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1000;0.1083" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km in <tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1083;0.1167" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km in m<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1167;0.1250" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km in mi<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1250;0.1333" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km in mil<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1333;0.1417" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km in mile<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1417;0.1500" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">5 km in miles<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.1500;0.4667" values="0;1;0"/></text>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" keyTimes="0;0.1750;0.1958;0.4500;0.4667;1" values="0;0;1;1;0;0"/>
+      <animateTransform attributeName="transform" type="translate" dur="12.0s" repeatCount="indefinite" calcMode="spline"
+        keyTimes="0;0.1750;0.2042;0.2167;1" values="0 -14;0 -14;0 3;0 0;0 0" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1"/>
+      <rect x="300" y="168" width="680" height="96" rx="16" fill="#63e6be" opacity="0.12"/>
+      <text x="330" y="225" font-size="30">🟰</text>
+      <text x="378" y="198" fill="#fff" font-size="14" opacity="0.5">5 kilometres in miles</text>
+      <text x="378" y="240" fill="#fff" font-size="34" font-weight="700">3.107 mi</text>
+      <text x="955" y="224" fill="#fff" font-size="13" opacity="0.45" text-anchor="end">Enter to copy</text>
+    </g>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">e<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5000;0.5083" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">em<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5083;0.5167" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">emo<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5167;0.5250" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">emoj<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5250;0.5333" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">emoji<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5333;0.5417" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">emoji <tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5417;0.5500" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">emoji p<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5500;0.5583" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">emoji pa<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5583;0.5667" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">emoji par<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5667;0.5750" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">emoji part<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5750;0.5833" values="0;1;0"/></text>
+    <text x="352" y="85" fill="#fff" font-size="19" opacity="0">emoji party<tspan fill="#63e6be">|</tspan>
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5833;0.9667" values="0;1;0"/></text>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" keyTimes="0;0.6083;0.6292;0.9500;0.9667;1" values="0;0;1;1;0;0"/>
+      <animateTransform attributeName="transform" type="translate" dur="12.0s" repeatCount="indefinite" calcMode="spline"
+        keyTimes="0;0.6083;0.6375;0.6500;1" values="0 -14;0 -14;0 3;0 0;0 0" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1"/>      <rect x="300" y="168" width="680" height="96" rx="16" fill="#ffd60a" opacity="0.08"/>
+      <text x="322" y="190" fill="#fff" font-size="13" font-weight="600" opacity="0.7">Emoji for “party” · click to copy</text>
+      <rect x="318" y="202" width="62" height="52" rx="12" fill="#fff" opacity="0.1"/>
+      <text x="349" y="241" font-size="32" text-anchor="middle">🎉</text>
+      <rect x="394" y="202" width="62" height="52" rx="12" fill="#fff" opacity="0"/>
+      <text x="425" y="241" font-size="32" text-anchor="middle">🥳</text>
+      <rect x="470" y="202" width="62" height="52" rx="12" fill="#fff" opacity="0"/>
+      <text x="501" y="241" font-size="32" text-anchor="middle">🎊</text>
+      <rect x="546" y="202" width="62" height="52" rx="12" fill="#fff" opacity="0"/>
+      <text x="577" y="241" font-size="32" text-anchor="middle">🪅</text>
+      <rect x="622" y="202" width="62" height="52" rx="12" fill="#fff" opacity="0"/>
+      <text x="653" y="241" font-size="32" text-anchor="middle">🍾</text>
+      <rect x="698" y="202" width="62" height="52" rx="12" fill="#fff" opacity="0"/>
+      <text x="729" y="241" font-size="32" text-anchor="middle">🎈</text>
+      <rect x="774" y="202" width="62" height="52" rx="12" fill="#fff" opacity="0"/>
+      <text x="805" y="241" font-size="32" text-anchor="middle">🪩</text>
+      <rect x="850" y="202" width="62" height="52" rx="12" fill="#fff" opacity="0"/>
+      <text x="881" y="241" font-size="32" text-anchor="middle">🎂</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 210" width="1280" height="210" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <!-- Illustration: Brimly's notch shows one live activity after another. -->
+  <defs>
+    <clipPath id="screen"><rect width="1280" height="210" rx="28"/></clipPath>
+    <radialGradient id="wall" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#1d2a4d"/><stop offset="0.6" stop-color="#0d1020"/><stop offset="1" stop-color="#06060a"/></radialGradient>
+    <linearGradient id="photo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ac8fa"/><stop offset="1" stop-color="#34c759"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+    <filter id="shadow" x="-30%" y="-40%" width="160%" height="200%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity="0.6"/></filter>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="1280" height="210" fill="url(#wall)"/>
+    <circle cx="260" cy="230" r="150" fill="#0a84ff" opacity="0.25" filter="url(#blur)"/>
+    <circle cx="1040" cy="220" r="150" fill="#30d158" opacity="0.16" filter="url(#blur)"/>
+    <rect width="1280" height="38" fill="#fff" opacity="0.06"/>
+    <g filter="url(#shadow)">
+      <rect y="-40" fill="#000">
+        <animate attributeName="width" dur="15.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.012;0.045;0.06;0.1267;0.1567;0.1787;0.2117;0.2267;0.2933;0.3233;0.3453;0.3783;0.3933;0.46;0.49;0.512;0.545;0.56;0.6267;0.6567;0.6787;0.7117;0.7267;0.7933;0.8233;0.8453;0.8783;0.8933;0.96;0.99;1" values="200;200;451.5;430;430;200;200;472.5;450;450;200;200;493.5;470;470;200;200;451.5;430;430;200;200;630.0;600;600;200;200;567.0;540;540;200;200" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1"/>
+        <animate attributeName="x" dur="15.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.012;0.045;0.06;0.1267;0.1567;0.1787;0.2117;0.2267;0.2933;0.3233;0.3453;0.3783;0.3933;0.46;0.49;0.512;0.545;0.56;0.6267;0.6567;0.6787;0.7117;0.7267;0.7933;0.8233;0.8453;0.8783;0.8933;0.96;0.99;1" values="540.0;540.0;414.2;425.0;425.0;540.0;540.0;403.8;415.0;415.0;540.0;540.0;393.2;405.0;405.0;540.0;540.0;414.2;425.0;425.0;540.0;540.0;325.0;340.0;340.0;540.0;540.0;356.5;370.0;370.0;540.0;540.0" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1"/>
+        <animate attributeName="height" dur="15.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.012;0.045;0.06;0.1267;0.1567;0.1787;0.2117;0.2267;0.2933;0.3233;0.3453;0.3783;0.3933;0.46;0.49;0.512;0.545;0.56;0.6267;0.6567;0.6787;0.7117;0.7267;0.7933;0.8233;0.8453;0.8783;0.8933;0.96;0.99;1" values="78;78;89;86;86;78;78;89;86;86;78;78;89;86;86;78;78;89;86;86;78;78;202.0;190;190;78;78;169.6;160;160;78;78" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1"/>
+        <animate attributeName="rx" dur="15.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.012;0.045;0.06;0.1267;0.1567;0.1787;0.2117;0.2267;0.2933;0.3233;0.3453;0.3783;0.3933;0.46;0.49;0.512;0.545;0.56;0.6267;0.6567;0.6787;0.7117;0.7267;0.7933;0.8233;0.8453;0.8783;0.8933;0.96;0.99;1" values="16;16;23;23;23;16;16;23;23;23;16;16;23;23;23;16;16;23;23;23;16;16;34;34;34;16;16;30;30;30;16;16" keySplines="0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1;0.3 0 0.2 1;0.4 0 0.6 1;0 0 1 1;0.55 0 0.25 1;0 0 1 1"/>
+      </rect>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" keyTimes="0;0.0500;0.0650;0.1167;0.1317;1" values="0;0;1;1;0;0"/>
+      <rect x="445" y="12" width="30" height="16" rx="4.5" fill="none" stroke="#30d158" stroke-width="2.2"/>
+      <rect x="448" y="15" width="20" height="10" rx="2" fill="#30d158"/>
+      <rect x="477" y="17" width="3" height="6" rx="1.5" fill="#30d158"/>
+      <text x="490" y="27" fill="#fff" font-size="16" font-weight="600">Charging</text>
+      <text x="835" y="27" fill="#30d158" font-size="16" font-weight="700" text-anchor="end">82%</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" keyTimes="0;0.2167;0.2317;0.2833;0.2983;1" values="0;0;1;1;0;0"/>
+      <text x="440" y="29" font-size="20">🎧</text>
+      <text x="475" y="27" fill="#fff" font-size="16" font-weight="600">AirPods Pro</text>
+      <text x="845" y="27" fill="#fff" font-size="14" opacity="0.6" text-anchor="end">Connected · 100%</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" keyTimes="0;0.3833;0.3983;0.4500;0.4650;1" values="0;0;1;1;0;0"/>
+      <circle cx="444" cy="22" r="13" fill="#0a84ff"/>
+      <path d="M444 15 v12 M439 23 l5 5 l5 -5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="466" y="27" fill="#fff" font-size="16" font-weight="600">AirDrop from Sam</text>
+      <rect x="815" y="9" width="30" height="27" rx="6" fill="url(#photo)"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" keyTimes="0;0.5500;0.5650;0.6167;0.6317;1" values="0;0;1;1;0;0"/>
+      <circle cx="450" cy="22" r="11" fill="none" stroke="#ff9f0a" stroke-width="2.6"/>
+      <path d="M450 16 v6 l4 3" stroke="#ff9f0a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <text x="470" y="27" fill="#fff" font-size="16" font-weight="600">Pasta timer</text>
+      <text x="835" y="27" fill="#ff9f0a" font-size="16" font-weight="700" text-anchor="end">Done!</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" keyTimes="0;0.7167;0.7317;0.7833;0.7983;1" values="0;0;1;1;0;0"/>
+      <circle cx="385" cy="62" r="15" fill="#d97857"/>
+      <text x="385" y="68" fill="#fff" font-size="17" font-weight="800" text-anchor="middle">✳</text>
+      <text x="412" y="58" fill="#fff" font-size="17" font-weight="700">Run a command?</text>
+      <text x="412" y="78" fill="#fff" font-size="13" opacity="0.55">Claude · brimly</text>
+      <rect x="372" y="94" width="400" height="34" rx="9" fill="#fff" opacity="0.08"/>
+      <text x="386" y="116" fill="#fff" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" opacity="0.85">npm run build</text>
+      <circle cx="830" cy="111" r="19" fill="#ff453a" opacity="0.9"/>
+      <path d="M823 104 l14 14 M837 104 l-14 14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="885" cy="111" r="19" fill="#30d158" opacity="0.95"/>
+      <path d="M876 111 l6 6 l11 -12" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="15.0s" repeatCount="indefinite" keyTimes="0;0.8833;0.8983;0.9500;0.9650;1" values="0;0;1;1;0;0"/>
+      <circle cx="415" cy="62" r="15" fill="#64d2ff"/>
+      <path d="M408 56 h14 a3 3 0 0 1 3 3 v6 a3 3 0 0 1 -3 3 h-8 l-5 4 v-4 h-1 a3 3 0 0 1 -3 -3 v-6 a3 3 0 0 1 3 -3 z" fill="#000" opacity="0.75"/>
+      <text x="442" y="58" fill="#fff" font-size="17" font-weight="700">Alex</text>
+      <text x="442" y="78" fill="#fff" font-size="13" opacity="0.55">Wi‑Fi group chat · tap to reply</text>
+      <text x="442" y="104" fill="#fff" font-size="16">lunch in 10? 🍕</text>
+    </g>
+  </g>
+</svg>
