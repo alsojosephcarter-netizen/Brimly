@@ -14,6 +14,10 @@ public static class Pages
             Page.Clipboard => new ClipboardPage(),
             Page.System => new SystemPage(),
             Page.Timer => new TimerPage(),
+            Page.Apps => new AppsPage(),
+            Page.Weather => new WeatherPage(),
+            Page.Notes => new NotesPage(),
+            Page.Colors => new ColorsPage(),
             _ => new MissingPage(Title(p)),
         };
         page.Attach(m);

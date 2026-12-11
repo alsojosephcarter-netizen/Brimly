@@ -18,6 +18,7 @@ public sealed class NotchWindow
     public NotchModel Model { get; private set; } = null!;
     Window win = null!;
     IntPtr hwnd;
+    public IntPtr Hwnd => hwnd;
     NotchView view = null!;
     Microsoft.UI.Dispatching.DispatcherQueueTimer? hover;
     bool hot = true;
