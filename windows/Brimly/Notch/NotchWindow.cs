@@ -309,6 +309,21 @@ public sealed class NotchWindow
         if (!hiddenForFullScreen) SetWindowPos(hwnd, HWND_TOPMOST, 0, 0, 0, 0, SWP_NOMOVE | SWP_NOSIZE | SWP_NOACTIVATE | SWP_NOOWNERZORDER);
     }
 
+    /// Whether a game, video or slideshow fills the notch's screen right now (used by break reminders too).
+    public bool FullScreenInFront
+    {
+        get
+        {
+            if (SHQueryUserNotificationState(out int st) == 0 && (st == QUNS_RUNNING_D3D_FULL_SCREEN || st == QUNS_PRESENTATION_MODE)) return true;
+            var fg = GetForegroundWindow();
+            if (fg == IntPtr.Zero || fg == hwnd || fg == GetShellWindow() || fg == GetDesktopWindow()) return false;
+            var cls = ClassName(fg);
+            if (cls is "Progman" or "WorkerW" or "Shell_TrayWnd" or "Shell_SecondaryTrayWnd" || !GetWindowRect(fg, out var wr)) return false;
+            var mr = monitorRect;
+            return wr.Left <= mr.Left && wr.Top <= mr.Top && wr.Right >= mr.Right && wr.Bottom >= mr.Bottom;
+        }
+    }
+
     /// Hides the notch while a game, video or slideshow fills the screen it's on.
     void CheckFullScreen()
     {

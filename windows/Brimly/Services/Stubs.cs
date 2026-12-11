@@ -6,10 +6,6 @@ using Windows.Foundation;
 namespace Brimly.Services;
 
 public sealed class Camera { public static Camera Shared { get; } = new(); public bool Running, Recording; public void Stop() { } }
-public sealed class Rewind { public static Rewind Shared { get; } = new(); public void Start(NotchModel m) { } public void Add(string kind, string title, string detail, string reference) { } public void Clear() { } }
-public sealed class Breaks { public static Breaks Shared { get; } = new(); public void Start(NotchModel m) { } }
-public sealed class AppVolume { public static AppVolume Shared { get; } = new(); public void Refresh() { } public void Start() { } }
-public sealed class SpeedTest { public static SpeedTest Shared { get; } = new(); public List<object> History = new(); public void Stop() { } }
 public sealed class NotchPlayer
 {
     public static NotchPlayer Shared { get; } = new();
@@ -32,3 +28,4 @@ public static class ClaudeMark { public static FrameworkElement Make(double size
 public sealed record Peer(string Id, string Name);
 public sealed class Nearby { public static Nearby Shared { get; } = new(); public List<Peer> Peers = new(); public void Start() { } public void Stop() { } }
 public sealed class NotchSearch { public static NotchSearch Shared { get; } = new(); public void Clear() { } }
+public static class Browser { public static void Open(string url) => Shell.Open(url); }

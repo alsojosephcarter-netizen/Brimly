@@ -18,6 +18,9 @@ public static class Pages
             Page.Weather => new WeatherPage(),
             Page.Notes => new NotesPage(),
             Page.Colors => new ColorsPage(),
+            Page.Rewind => new RewindPage(),
+            Page.Volume => new VolumePage(),
+            Page.Speed => new SpeedPage(),
             _ => new MissingPage(Title(p)),
         };
         page.Attach(m);

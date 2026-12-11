@@ -167,7 +167,28 @@ public sealed class SettingsWindow : Window
                 Row("Notch eyes", Switch(P.NotchEyes, v => P.Set(Feature.Eyes, v)), "Two little eyes in the closed notch follow your mouse."),
                 Row("Notch pet", Switch(P.NotchPet, v => { P.NotchPet = v; Save(); }, P.IsOn(Feature.Pet)), P.IsOn(Feature.Pet) ? "A small friend who lives behind the notch." : "Turned off in Features.")),
             Section("Hand gestures",
-                Row("Hand gestures", Switch(false, _ => { }, false), why ?? "Not available on Windows.")));
+                Row("Hand gestures", Switch(false, _ => { }, false), why ?? "Not available on Windows.")),
+            Section("Live captions",
+                Row("Live captions", Button("Open", Services.Captions.Open), Services.Captions.Available
+                    ? "Opens Windows' own Live Captions: subtitles for anything your PC plays. Made on this PC; nothing is saved."
+                    : "Needs Windows 11 (version 22H2 or later).")),
+            BreakSection(),
+            Note("Only counts time you're actually at your PC. Waits while the mic or camera is in use or something is full screen, and starts over after you've been away for 5 minutes. ✓ dismisses a reminder, ↻ snoozes it for 10 minutes."));
+    }
+
+    static FrameworkElement BreakSection()
+    {
+        if (!P.IsOn(Feature.Breaks)) return Section("Break reminders", Row("Break reminders", null, "Turned off in Features."));
+        var b = Services.Breaks.Shared;
+        var rows = Enum.GetValues<Services.BreakKind>().Select(k =>
+        {
+            var controls = new StackPanel { Orientation = Orientation.Horizontal, Spacing = 8 };
+            controls.Children.Add(Choice(b.S[k].Minutes, Services.Breaks.Choices, m => m < 60 ? $"Every {m} min" : m == 60 ? "Every hour" : $"Every {m / 60.0:0.#} hours", m => b.Set(k, minutes: m)));
+            controls.Children.Add(Switch(b.S[k].On, v => b.Set(k, on: v)));
+            return (FrameworkElement)Row(Services.Breaks.Label(k), controls, null, Services.Breaks.Icon(k), Services.Breaks.Color(k));
+        }).ToList();
+        rows.Add(Row("Try one now", Button("Show", () => b.Remind(Services.BreakKind.Water))));
+        return Section("Break reminders", rows.ToArray());
     }
 
     // ---------- Theme ----------
