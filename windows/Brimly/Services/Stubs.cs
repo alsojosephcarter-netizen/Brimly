@@ -33,7 +33,6 @@ public sealed class ClaudeHub
 public static class ClaudeMark { public static FrameworkElement Make(double size, AITool tool, bool spinning) => Ui.Icon(G.Sparkle, size, C.ClaudeOrange); }
 public sealed record Peer(string Id, string Name);
 public sealed class Nearby { public static Nearby Shared { get; } = new(); public List<Peer> Peers = new(); public void Start() { } public void Stop() { } }
-public sealed class Media { public static Media Shared { get; } = new(); public void Start(NotchModel m) { } public void PlayPause() { } public void Next() { } public void Refresh() { } }
 public sealed class NotchSearch { public static NotchSearch Shared { get; } = new(); public void Clear() { } }
 public sealed class Weather
 {
