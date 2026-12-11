@@ -11,6 +11,9 @@ public static class Pages
         {
             Page.Home => new HomePage(),
             Page.Media => new MediaPage(),
+            Page.Clipboard => new ClipboardPage(),
+            Page.System => new SystemPage(),
+            Page.Timer => new TimerPage(),
             _ => new MissingPage(Title(p)),
         };
         page.Attach(m);

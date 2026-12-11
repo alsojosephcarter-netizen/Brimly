@@ -33,13 +33,3 @@ public static class ClaudeMark { public static FrameworkElement Make(double size
 public sealed record Peer(string Id, string Name);
 public sealed class Nearby { public static Nearby Shared { get; } = new(); public List<Peer> Peers = new(); public void Start() { } public void Stop() { } }
 public sealed class NotchSearch { public static NotchSearch Shared { get; } = new(); public void Clear() { } }
-public sealed class Weather
-{
-    public static Weather Shared { get; } = new();
-    public sealed record Current(double Temp, int Code, bool IsDay);
-    public Current? Now; public string Place = ""; public double High, Low; public string? Error = "Weather arrives in the next test build.";
-    public void Refresh() { }
-    public static string Symbol(int code, bool day) => G.Cloud;
-    public static Windows.UI.Color Tint(int code) => C.Blue;
-    public static string Describe(int code) => "";
-}

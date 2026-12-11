@@ -28,16 +28,19 @@ jobs:
 
       - name: Build Brimly
         shell: pwsh
+        working-directory: windows
         run: |
-          dotnet publish windows/Brimly/Brimly.csproj -c Release -r win-${{ matrix.arch }} -p:Platform=${{ matrix.arch }} -o out/Brimly
+          dotnet --version
+          dotnet publish Brimly/Brimly.csproj -c Release -r win-${{ matrix.arch }} -p:Platform=${{ matrix.arch }} -o ../out/Brimly
           if ($LASTEXITCODE -ne 0) { exit 1 }
 
       - name: Build notch-hook (helper for coding agents)
         shell: pwsh
+        working-directory: windows
         run: |
-          dotnet publish windows/NotchHook/NotchHook.csproj -c Release -r win-${{ matrix.arch }} -o out/hook
+          dotnet publish NotchHook/NotchHook.csproj -c Release -r win-${{ matrix.arch }} -o ../out/hook
           if ($LASTEXITCODE -ne 0) { exit 1 }
-          Copy-Item out/hook/notch-hook.exe out/Brimly/
+          Copy-Item ../out/hook/notch-hook.exe ../out/Brimly/
 
       - name: Add read-me files
         shell: pwsh
