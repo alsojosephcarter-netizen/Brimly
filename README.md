@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-macOS.zip"><img src="docs/readme/btn-macos.svg" height="64" alt="Download for macOS"></a>
-  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-x64.zip"><img src="docs/readme/btn-windows.svg" height="64" alt="Download for Windows"></a>
-  <a href="https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip"><img src="docs/readme/btn-windows-arm.svg" height="64" alt="Download for Windows on ARM"></a>
+  <a href="https://github.com/j0esk1/Brimly/releases/latest/download/Brimly-macOS.zip"><img src="docs/readme/btn-macos.svg" height="64" alt="Download for macOS"></a>
+  <a href="https://github.com/j0esk1/Brimly/releases/latest/download/Brimly-Windows-x64.zip"><img src="docs/readme/btn-windows.svg" height="64" alt="Download for Windows"></a>
+  <a href="https://github.com/j0esk1/Brimly/releases/latest/download/Brimly-Windows-arm64.zip"><img src="docs/readme/btn-windows-arm.svg" height="64" alt="Download for Windows on ARM"></a>
 </p>
 
 <p align="center">
@@ -162,7 +162,7 @@ Everyone running Brimly on the same Wi‑Fi joins one little group chat. Message
   <img src="docs/readme/blip.png" width="100%" alt="Blip's pixel menu with its NOTCH button, and Blip living in the notch: normal, dancing with headphones, in a wizard hat and asleep">
 </p>
 
-**[Blip!](https://github.com/alsojosephcarter-netizen/Blip)** is a tiny pixel creature that lives on your desktop: it eats files, grows up based on what you do, and climbs your windows. When you'd rather it didn't run around your screen, **send it up to the notch**. Tap **NOTCH** in Blip's menu and it moves into Brimly as a live activity, right next to your music. It keeps dancing, sleeping and wearing its outfits up there, and whatever it says pops out of the notch.
+**[Blip!](https://github.com/j0esk1/Blip)** is a tiny pixel creature that lives on your desktop: it eats files, grows up based on what you do, and climbs your windows. When you'd rather it didn't run around your screen, **send it up to the notch**. Tap **NOTCH** in Blip's menu and it moves into Brimly as a live activity, right next to your music. It keeps dancing, sleeping and wearing its outfits up there, and whatever it says pops out of the notch.
 
 Open the notch and tap 🐾 to send Blip back down to your desktop.
 
@@ -192,7 +192,7 @@ Brimly has no analytics, and its developer runs no servers. Almost everything st
 <td width="50%" valign="top">
 
 #### 🍎 Mac
-1. [Download `Brimly-macOS.zip`](https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-macOS.zip) and unzip it.
+1. [Download `Brimly-macOS.zip`](https://github.com/j0esk1/Brimly/releases/latest/download/Brimly-macOS.zip) and unzip it.
 2. Drag **Brimly** into **Applications** and open it.
 3. macOS will block it the first time, because Brimly isn't signed with an Apple developer account yet. Open **System Settings → Privacy & Security**, scroll down, click **Open Anyway** next to Brimly, then confirm.
 
@@ -202,7 +202,7 @@ Brimly has no analytics, and its developer runs no servers. Almost everything st
 <td width="50%" valign="top">
 
 #### 🪟 Windows <sup>preview</sup>
-1. [Download `Brimly-Windows-x64.zip`](https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-x64.zip) (or the [ARM version](https://github.com/alsojosephcarter-netizen/Brimly/releases/latest/download/Brimly-Windows-arm64.zip) for Snapdragon PCs) and unzip it.
+1. [Download `Brimly-Windows-x64.zip`](https://github.com/j0esk1/Brimly/releases/latest/download/Brimly-Windows-x64.zip) (or the [ARM version](https://github.com/j0esk1/Brimly/releases/latest/download/Brimly-Windows-arm64.zip) for Snapdragon PCs) and unzip it.
 2. Double-click **Brimly.exe**.
 3. If you see "Windows protected your PC", click **More info → Run anyway**.
 
