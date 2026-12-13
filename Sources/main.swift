@@ -1130,6 +1130,7 @@ struct PageSwitch: View {
 struct HomeButtons: View {
     @ObservedObject var model: NotchModel
     @ObservedObject var prefs = Prefs.shared
+    @ObservedObject var blip = BlipLink.shared
     var body: some View {
         HStack(spacing: 8) {
             wide
@@ -1172,6 +1173,12 @@ struct HomeButtons: View {
         if prefs.showAIButton {
             SquareButton(icon: prefs.aiTool.icon, color: prefs.aiTool.color, help: prefs.aiTool.rawValue) {
                 model.open(.claude)
+            }
+            .frame(width: 34)
+        }
+        if BlipLink.shared.here {
+            SquareButton(icon: "pawprint.fill", color: .yellow, help: "Send \(BlipLink.shared.name) back to the desktop") {
+                BlipLink.shared.sendHome()
             }
             .frame(width: 34)
         }
@@ -2126,6 +2133,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         NotchPlayer.shared.model = model
         NotchPlayer.shared.makeRoom = { [weak self] in self?.refitPanel() }
         ClaudeHub.shared.model = model
+        BlipLink.shared.model = model
+        BlipLink.shared.start()
         TopBarActions.open = { [weak self] p in self?.barOpen(p) }
         ColorPicker.shared.model = model
         WispEngine.shared.model = model
@@ -2844,6 +2853,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         WispEngine.shared.flush()
         MicMute.shared.restoreOnQuit()      // never leave the mic muted after Notch quits
         Captions.shared.stop()
+        BlipLink.shared.goodbye()           // Blip goes back to the desktop
     }
 
     var screen: NSScreen { NSScreen.screens.first ?? NSScreen.main! }

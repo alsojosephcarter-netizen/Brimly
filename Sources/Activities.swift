@@ -100,6 +100,7 @@ extension NotchModel {
         mirrorLive || musicShown || micShown || cameraShown || capsShown || focusShown || micMuted
             || countdownEnd != nil || countdownPaused != nil || stopwatchStart != nil
             || !ClaudeHub.shared.working.isEmpty
+            || BlipLink.shared.here
     }
 }
 
@@ -249,6 +250,7 @@ struct StatusRow: View {
 
     var body: some View {
         HStack(spacing: 8) {
+            BlipInNotch(height: max(22, model.barHeight - 3))   // Blip, when he lives in the notch
             if model.mirrorLive {
                 CameraCover(camera: model.camera, size: 18, radius: 4)
                     .transition(.scale.combined(with: .opacity))
