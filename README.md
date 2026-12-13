@@ -170,6 +170,84 @@ Open the notch and tap 🐾 to send Blip back down to your desktop.
 
 <br>
 
+## 🔌 What 3rd party apps work with Brimly?
+
+Brimly gets along with the apps you already use. Here's every app it can show live activities from, connect to, or pull things from.
+
+<sub>This list is for the Mac version. The Windows preview has its own, smaller set.</sub>
+
+#### 🎵 Music and video
+
+| App | What Brimly does |
+|---|---|
+| **Spotify** | Song, artist and artwork in the notch, a waveform that moves with the music, play / pause / skip, and the song's link saved in Rewind |
+| **Apple Music** | Song, artist and artwork, controls and a seek bar |
+| **Safari** | What's playing in any tab, with its title, artwork and position, and pause / seek in the right tab ¹ |
+| **YouTube, Netflix and other web apps** | Show up as what's playing, in Safari or as a web app in the Dock |
+| **Chrome, Arc, Firefox, Edge, Brave and other browsers** | Show up as what's playing, controlled with your media keys |
+| **Podcasts, QuickTime, VLC, IINA, games… anything that plays sound** | Shows up as what's playing, controlled with your media keys, and gets its own volume, speaker and EQ on the Volume page |
+
+<sub>¹ For the song name, turn on Safari › Settings › Advanced › <i>Show features for web developers</i>, then Develop › <i>Allow JavaScript from Apple Events</i>. Without it Safari still shows up, just without the title.</sub>
+
+#### 🤖 AI and coding
+
+| App | What Brimly does |
+|---|---|
+| **Claude Code** | Live progress for every session, **Allow / Deny** permission prompts right from the notch, and new tasks started from the notch |
+| **Cursor** | Each agent chat shows what it's doing and when it's done; new tasks open your project in Cursor |
+| **Codex** | Start new tasks from the notch |
+| **WispAI** | Chat with WispAI's on-device models (Qwen, Llama) right in the notch. Nothing you type leaves your Mac |
+
+<sub>Brimly connects to Claude Code and Cursor by adding a small hook to their settings. It saves a backup first, and you can disconnect any time in Settings.</sub>
+
+#### 📞 Calls and meetings
+
+| App | What Brimly does |
+|---|---|
+| **FaceTime, WhatsApp, Zoom, Microsoft Teams, Discord… any app that rings** | Incoming calls drop out of the notch with **Accept / Decline** buttons |
+| **Zoom, Google Meet, Microsoft Teams, Webex, FaceTime, Whereby, Discord** | A **Join** button for your next meeting, when its link is in the calendar event |
+| **Any app using your mic or camera** | A dot in the notch while it's on, with a timer for the mic |
+
+#### 🔔 Notifications
+
+| App | What Brimly does |
+|---|---|
+| **Messages, Slack, Discord, Mail, WhatsApp… any app** | Its notification banners show up as a live activity in the notch. Tap one to open it |
+
+<sub>Calls and notifications need Accessibility access: right-click the open notch › Permissions.</sub>
+
+#### 📅 Calendar and reminders
+
+| App | What Brimly does |
+|---|---|
+| **Calendar**, including Google, Outlook / Exchange and iCloud calendars you've added to it | Your next meeting, with a Join button |
+| **Reminders** | Reminders pop up when they're due |
+
+#### 🔐 Password managers
+
+| App | What Brimly does |
+|---|---|
+| **1Password and other password managers** | The clipboard history **skips** passwords you copy, so they're never saved |
+
+#### 🐣 Pets
+
+| App | What Brimly does |
+|---|---|
+| **[Blip!](https://github.com/j0esk1/Blip)** | Blip moves into the notch as a live activity, and pops back down with 🐾 |
+
+#### 🌐 Free web services <sup>no accounts needed</sup>
+
+| Service | What Brimly uses it for |
+|---|---|
+| **Open-Meteo** | The weather page |
+| **Frankfurter** (European Central Bank rates) | Currency conversion in Search |
+| **Google, DuckDuckGo, Bing** | Searching in NotchBrowse (you pick which) |
+| **Hugging Face** | Downloading WispAI's models, once |
+
+<sub>Plus what's built into macOS: Spotlight for Search, Apple's on-device translator, Bluetooth headphones and devices, downloads, screenshots, charging, Focus and more.</sub>
+
+<br>
+
 ## 🔒 Private by design
 
 <table>
