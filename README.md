@@ -156,6 +156,20 @@ Everyone running Brimly on the same Wi‑Fi joins one little group chat. Message
 
 <br>
 
+## 🐣 Works with Blip
+
+<p align="center">
+  <img src="docs/readme/blip.png" width="100%" alt="Blip's pixel menu with its NOTCH button, and Blip living in the notch: normal, dancing with headphones, in a wizard hat and asleep">
+</p>
+
+**[Blip!](https://github.com/alsojosephcarter-netizen/Blip)** is a tiny pixel creature that lives on your desktop: it eats files, grows up based on what you do, and climbs your windows. When you'd rather it didn't run around your screen, **send it up to the notch**. Tap **NOTCH** in Blip's menu and it moves into Brimly as a live activity, right next to your music. It keeps dancing, sleeping and wearing its outfits up there, and whatever it says pops out of the notch.
+
+Open the notch and tap 🐾 to send Blip back down to your desktop.
+
+<p align="center"><sub>Mac only. Both apps need to be running; they talk to each other on your Mac and nowhere else.</sub></p>
+
+<br>
+
 ## 🔒 Private by design
 
 <table>
